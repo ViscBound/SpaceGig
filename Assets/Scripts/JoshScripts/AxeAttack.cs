@@ -13,19 +13,18 @@ public class AxeAttack : MonoBehaviour
     [Header("Attack Settings")]
     [SerializeField] private float attackDuration = 0.2f;
     [SerializeField] private int attackDamage = 20;
+    [SerializeField] private float attackCooldown = 0.5f;
+    private float nextAttack;
 
     [Header("Input")]
     [SerializeField] private InputActionReference attackAction;
     [SerializeField] private Animator animator;
     
 
-
-
     public bool isAttacking;
 
     private void Awake()
     {
-
         axeSprite.enabled = false;
         axeCollider.enabled = false;
     }
@@ -46,7 +45,7 @@ public class AxeAttack : MonoBehaviour
     {
         if (attackAction != null &&
             attackAction.action.WasPressedThisFrame() &&
-            !isAttacking)
+            !isAttacking && Time.time >= nextAttack)
         {
             StartCoroutine(Attack());
         }
@@ -67,6 +66,7 @@ public class AxeAttack : MonoBehaviour
         //axeSprite.enabled = false;
         Debug.Log("attack end");
         isAttacking = false;
+        nextAttack = Time.time + attackCooldown;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
