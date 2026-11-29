@@ -345,6 +345,26 @@ PrefabInstance:
       propertyPath: animator
       value: 
       objectReference: {fileID: 2143484090}
+    - target: {fileID: 6554580704137442295, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerAttackSound.Path
+      value: event:/Player Attack
+      objectReference: {fileID: 0}
+    - target: {fileID: 6554580704137442295, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerAttackSound.Guid.Data1
+      value: -1957906952
+      objectReference: {fileID: 0}
+    - target: {fileID: 6554580704137442295, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerAttackSound.Guid.Data2
+      value: 1279158589
+      objectReference: {fileID: 0}
+    - target: {fileID: 6554580704137442295, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerAttackSound.Guid.Data3
+      value: 1815899551
+      objectReference: {fileID: 0}
+    - target: {fileID: 6554580704137442295, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerAttackSound.Guid.Data4
+      value: 548159636
+      objectReference: {fileID: 0}
     - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
       propertyPath: oxygenFill
       value: 
@@ -358,12 +378,32 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1368614402}
     - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerHitSound.Path
+      value: event:/Player Hit
+      objectReference: {fileID: 0}
+    - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
       propertyPath: maxVignetteIntensity
       value: 0.6
       objectReference: {fileID: 0}
     - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
       propertyPath: vignetteFadeOutOxygen
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerHitSound.Guid.Data1
+      value: 733102879
+      objectReference: {fileID: 0}
+    - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerHitSound.Guid.Data2
+      value: 1139740942
+      objectReference: {fileID: 0}
+    - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerHitSound.Guid.Data3
+      value: -1535474540
+      objectReference: {fileID: 0}
+    - target: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
+      propertyPath: playerHitSound.Guid.Data4
+      value: -1818006830
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -44296,10 +44336,10 @@ GameObject:
   m_Component:
   - component: {fileID: 467589236}
   - component: {fileID: 467589235}
-  - component: {fileID: 467589234}
   - component: {fileID: 467589233}
   - component: {fileID: 467589232}
   - component: {fileID: 467589237}
+  - component: {fileID: 467589238}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -44383,14 +44423,6 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!81 &467589234
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 467589231}
-  m_Enabled: 1
 --- !u!20 &467589235
 Camera:
   m_ObjectHideFlags: 0
@@ -44481,6 +44513,20 @@ MonoBehaviour:
   m_CropFrameX: 0
   m_CropFrameY: 0
   m_StretchFill: 0
+--- !u!114 &467589238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467589231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!4 &469073875 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6481707254074421808, guid: 4ab2595778533ce4e988f7c1192b5778, type: 3}

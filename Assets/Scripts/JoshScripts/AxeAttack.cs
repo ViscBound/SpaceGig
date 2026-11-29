@@ -2,13 +2,15 @@ using PlatformerController2D.Runtime.Scripts.Systems;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
+using FMODUnity;
+using FMOD.Studio;
 
 public class AxeAttack : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private SpriteRenderer axeSprite;
     [SerializeField] private Collider2D axeCollider;
+    public EventReference playerAttackSound;
 
     [Header("Attack Settings")]
     [SerializeField] private float attackDuration = 0.2f;
@@ -57,6 +59,15 @@ public class AxeAttack : MonoBehaviour
         animator.Play("Attack");
         isAttacking = true;
         Debug.Log("attack start");
+
+        if (!playerAttackSound.IsNull)
+        {
+            RuntimeManager.PlayOneShot(playerAttackSound, transform.position);
+        }
+        else
+        {
+            Debug.LogWarning("Player axe SFX is not assigned.");
+        }
 
         //axeSprite.enabled = true;
         axeCollider.enabled = true;
