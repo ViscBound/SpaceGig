@@ -134,7 +134,7 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
+    pivot: {x: 0.5, y: 0.625}
     oldSize: {x: 4, y: 4}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
@@ -155,6 +155,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e458f2aa2a28ce4ba6ee8fdf00f9c1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WallFlowerController
+  enemyProjectileSound:
+    Guid:
+      Data1: -1900846451
+      Data2: 1236413303
+      Data3: 748191673
+      Data4: 105638676
+    Path: event:/Enemy2 Projectile
   playerHead: {fileID: 0}
   pointA: {fileID: 0}
   pointB: {fileID: 0}
@@ -162,6 +169,8 @@ MonoBehaviour:
   projectilePrefab: {fileID: 2968776789676073737, guid: 9c1656cb308d68244b40a05d9697003a, type: 3}
   firePoint: {fileID: 4391633395903037256}
   fireInterval: 2
+  firingDirection: 0
+  animator: {fileID: 0}
 --- !u!114 &5137696593378038209
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -177,6 +186,10 @@ MonoBehaviour:
   maxHealth: 100
   currentHealth: 0
   enemySprite: {fileID: 1220435205812337024}
+  wallToRestore: {fileID: 0}
+  onDeath:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!95 &3472464266420267661
 Animator:
   serializedVersion: 7

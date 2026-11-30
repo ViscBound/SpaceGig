@@ -1,6 +1,8 @@
 fileFormatVersion: 2
-guid: 209e84d930e03e64db8d1923b62c2cfc
-TextScriptImporter:
+guid: 413eb7b5051c4d444a6d3f21722d1091
+labels:
+- FMOD
+DefaultImporter:
   externalObjects: {}
   userData: 
   assetBundleName: 

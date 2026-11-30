@@ -45621,14 +45621,6 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4674901781730226460, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4674901781730226460, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 6069755127536586241, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -45709,12 +45701,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6835198120784368724, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_Type
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6835198120784368724, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_FillAmount
+    - target: {fileID: 6399903978276992907, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
+      propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6837462927339771393, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
@@ -45728,14 +45716,6 @@ PrefabInstance:
     - target: {fileID: 6856303135155262529, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
       propertyPath: m_Value
       value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 6939314569553951292, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: -10.10263
-      objectReference: {fileID: 0}
-    - target: {fileID: 6939314569553951292, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7182353842649788142, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
       propertyPath: m_AnchorMax.x
@@ -45756,30 +45736,6 @@ PrefabInstance:
     - target: {fileID: 7835286181393480915, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
       propertyPath: m_IsActive
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8287778537018898874, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 57.1423
-      objectReference: {fileID: 0}
-    - target: {fileID: 8287778537018898874, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 36.7988
-      objectReference: {fileID: 0}
-    - target: {fileID: 8287778537018898874, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -207.9
-      objectReference: {fileID: 0}
-    - target: {fileID: 8287778537018898874, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -119.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9124967572919823728, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_Type
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 9124967572919823728, guid: b5c42d1feef01f541aedb4d73490653e, type: 3}
-      propertyPath: m_FillOrigin
-      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -81707,6 +81663,69 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &1414099199
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1414099201}
+  - component: {fileID: 1414099200}
+  m_Layer: 0
+  m_Name: BG Music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1414099200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414099199}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -602981217
+      Data2: 1204379208
+      Data3: 534400138
+      Data4: -1085638425
+    Path: event:/Main Menu Music
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!4 &1414099201
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414099199}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -4.09503, y: 11.42271, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1436849004 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6997760616827296099, guid: 23d381eefe114ab4a95bd6201362d3e8, type: 3}
@@ -86283,3 +86302,4 @@ SceneRoots:
   - {fileID: 1094177875}
   - {fileID: 1753594626}
   - {fileID: 634875374}
+  - {fileID: 1414099201}

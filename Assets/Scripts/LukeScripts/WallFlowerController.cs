@@ -1,4 +1,6 @@
 using UnityEngine;
+using FMODUnity;
+using FMOD.Studio;
 
 public class WallFlowerController : MonoBehaviour
 {
@@ -7,6 +9,8 @@ public class WallFlowerController : MonoBehaviour
         Left,
         Right
     }
+
+    public EventReference enemyProjectileSound;
 
     [Header("Player Settings")]
     public Transform playerHead;
@@ -74,6 +78,15 @@ public class WallFlowerController : MonoBehaviour
 
         if (animator != null)
             animator.SetTrigger("Shoot");
+
+        if (!enemyProjectileSound.IsNull)
+        {
+            RuntimeManager.PlayOneShot(enemyProjectileSound, transform.position);
+        }
+        else
+        {
+            Debug.LogWarning("Enemy 2 SFX is not assigned.");
+        }
     }
 
     // Animation Event to fire projectile on certain frame
