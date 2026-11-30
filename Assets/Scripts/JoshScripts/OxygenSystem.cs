@@ -5,6 +5,8 @@ using PlatformerController2D.Runtime.Scripts.StateMachine;
 using PlatformerController2D.Runtime.Scripts.StateMachine.PlayerStateMachine.PlayerState;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
+using FMODUnity;
+using FMOD.Studio;
 
 public class OxygenSystem : MonoBehaviour
 {
@@ -12,6 +14,7 @@ public class OxygenSystem : MonoBehaviour
     [SerializeField] private Slider oxygenSlider;
     [SerializeField] private Image oxygenFill;
     [SerializeField] private PlayerController player;
+    public EventReference playerHitSound;
 
     [Header("Oxygen Settings")]
     public int maxOxygen = 100;
@@ -89,6 +92,14 @@ public class OxygenSystem : MonoBehaviour
     {
         currentOxygen -= damage;
         currentOxygen = Mathf.Clamp(currentOxygen, 0f, maxOxygen);
+        if (!playerHitSound.IsNull)
+        {
+            RuntimeManager.PlayOneShot(playerHitSound, transform.position);
+        }
+        else
+        {
+            Debug.LogWarning("Player hit SFX is not assigned.");
+        }
 
         UpdateOxygenUI();
 

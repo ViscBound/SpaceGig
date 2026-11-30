@@ -1,4 +1,6 @@
 using UnityEngine;
+using FMODUnity;
+using FMOD.Studio;
 
 public class EnemyPatrol : MonoBehaviour
 {
@@ -19,6 +21,7 @@ public class EnemyPatrol : MonoBehaviour
     public float hitboxDuration = 0.2f;
     public Collider2D attackHitbox;
     public EnemyAttackHitbox hitboxScript;
+    public EventReference enemyAttackSound;
 
     private Rigidbody2D rb;
     private Transform currentPoint;
@@ -199,6 +202,15 @@ public class EnemyPatrol : MonoBehaviour
     {
         if (hitboxScript != null)
             hitboxScript.EnableHitbox();
+
+        if (!enemyAttackSound.IsNull)
+        {
+            RuntimeManager.PlayOneShot(enemyAttackSound, transform.position);
+        }
+        else
+        {
+            Debug.LogWarning("Enemy 1 SFX is not assigned.");
+        }
     }
 
     // public void DisableAttackHitbox()

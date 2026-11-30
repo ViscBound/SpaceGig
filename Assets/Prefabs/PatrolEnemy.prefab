@@ -326,6 +326,13 @@ MonoBehaviour:
   hitboxDuration: 0.2
   attackHitbox: {fileID: 4955383664995463191}
   hitboxScript: {fileID: 7834501826800360378}
+  enemyAttackSound:
+    Guid:
+      Data1: 1201439543
+      Data2: 1264636129
+      Data3: 1744750523
+      Data4: -981665653
+    Path: event:/Enemy1 Attack
   TouchingPlayer: 0
 --- !u!114 &8651794188830482349
 MonoBehaviour:
