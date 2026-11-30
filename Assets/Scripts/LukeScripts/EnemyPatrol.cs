@@ -184,6 +184,7 @@ public class EnemyPatrol : MonoBehaviour
         FacePlayer();
 
         animator.SetBool("Moving", false);
+        animator.SetTrigger("Attack");
 
         // TEMP: UNTIL ATTACK ANIM IS MADE
         if (hitboxScript != null)
@@ -195,7 +196,7 @@ public class EnemyPatrol : MonoBehaviour
         attackWindup + hitboxDuration);
         // END TEMP
 
-        // animator.SetTrigger("Attack");
+        // 
     }
 
     public void EnableAttackHitbox()

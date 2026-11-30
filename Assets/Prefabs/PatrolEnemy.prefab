@@ -323,7 +323,7 @@ MonoBehaviour:
   attackRange: 3.5
   attackCooldown: 1.5
   attackWindup: 0.7
-  hitboxDuration: 0.2
+  hitboxDuration: 0.6
   attackHitbox: {fileID: 4955383664995463191}
   hitboxScript: {fileID: 7834501826800360378}
   enemyAttackSound:
@@ -427,7 +427,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1122800686011637017
 Transform:
   m_ObjectHideFlags: 0
